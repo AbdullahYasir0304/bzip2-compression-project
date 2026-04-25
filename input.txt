@@ -1,0 +1,1 @@
+This is a simple test file. This file is used to test compression algorithms. Compression works best when patterns repeat.
